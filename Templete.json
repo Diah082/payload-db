@@ -211,9 +211,9 @@
   },
     "eduv2": {
     "title": "XL AXIS EDUKASI JABAR V2",
-    "payload": "GET / HTTP/1.1[crlf]Host: trxpackages.api.axis.co.id.[host][crlf]Connection: Upgrade[crlf]Upgrade:websocket[crlf][crlf]",
-    "proxy": "trxpackages.api.axis.co.id",
-    "sni": "trxpackages.api.axis.co.id.[host]",
+    "payload": "GET / HTTP/1.1[crlf]Host: ads.ruangguru.com[crlf][crlf]PATCH / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade:websocket[crlf][crlf]",
+    "proxy": "edujs.nevpn.my.id:80",
+    "sni": "",
     "enhanced": ""
   },
     "edu njs": {
