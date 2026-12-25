@@ -8,7 +8,7 @@
   "ilped": {
     "title": "ILPED",
     "value": "api.quipper.com",
-    "wildcard": false,
+    "wildcard": true,
     "sni": false
   },
   "ilpedv1": {
