@@ -1,7 +1,7 @@
 {
-  "xl_cloudfront": {
-    "title": "XL OPOK CLOUDFRONT",
-    "value": "13.249.231.85",
+  "byuopok": {
+    "title": "BYU OPOK",
+    "value": "104.18.17.214",
     "wildcard": false,
     "sni": false
   },
