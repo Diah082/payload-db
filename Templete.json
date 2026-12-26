@@ -64,9 +64,9 @@
   },  
     "ilped": {
     "title": "TSEL ILPED",
-    "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf]User-Agent: [ua][crlf][crlf]",
+    "payload": "GET / HTTP/1.1[crlf]Host: api.quipper.com.[host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf]User-Agent: [ua][crlf][crlf]",
     "proxy": "api.quipper.com:443",
-    "sni": "[host]",
+    "sni": "api.quipper.com.[host]",
     "enhanced": ""
   },
     "ilpedv1": {
