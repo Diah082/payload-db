@@ -70,10 +70,10 @@
     "enhanced": ""
   },
     "ilpedv1": {
-    "title": "TSEL ILPED PH",
-    "payload": "GET / HTTP/1.1[crlf]Host: ph.quipper.com.[host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf]User-Agent: [ua][crlf][crlf]",
-    "proxy": "ph.quipper.com:443",
-    "sni": "ph.quipper.com.[host]",
+    "title": "TSEL ILPED NEW",
+    "payload": "GET / HTTP/1.1[crlf]Host: devs.quipper.com.[host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf]User-Agent: [ua][crlf][crlf]",
+    "proxy": "devs.quipper.com:443",
+    "sni": "devs.quipper.com.[host]",
     "enhanced": ""
   },
   "gamemax": {
