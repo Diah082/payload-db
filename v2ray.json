@@ -59,6 +59,12 @@
     "wildcard": false,
     "sni": false
   },
+  "eduv1": {
+    "title": "XL EDU NJS",
+    "value": "audisi.ruangguru.com",
+    "wildcard": false,
+    "sni": true
+  },
   "gamemax": {
     "title": "TSEL GAMEMAX",
     "value": "cf-vod.nimo.tv",
